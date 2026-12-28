@@ -1,0 +1,508 @@
+{
+  "ff9ff9197c2ae682cb347dcfb27a2c2c0be7b64f4cf10cf000eb9873f95689bc": {
+    "supplier": "Palm Grove Packaging",
+    "invoiceNumber": "INV-1001",
+    "invoiceDate": "2026-11-15",
+    "currency": "LKR",
+    "items": [
+      {
+        "description": "Printer paper A4",
+        "quantity": 11,
+        "unitPrice": 66.59,
+        "amount": 732.49
+      }
+    ],
+    "tax": 73.25,
+    "total": 805.74
+  },
+  "d88a914e648675f6cc040e401fc4c698cc74ff1fb18a8f384099203cb5f12870": {
+    "supplier": "Blue Kettle Foods",
+    "invoiceNumber": "INV-1002",
+    "invoiceDate": "2026-02-23",
+    "currency": "LKR",
+    "items": [
+      {
+        "description": "Receipt rolls",
+        "quantity": 3,
+        "unitPrice": 73.67,
+        "amount": 221.01
+      },
+      {
+        "description": "Ground coffee 1kg",
+        "quantity": 10,
+        "unitPrice": 23.21,
+        "amount": 232.1
+      }
+    ],
+    "tax": 45.31,
+    "total": 498.42
+  },
+  "56272d84810d59a6e72db0b5030ab9abf6a4e3f4b28a25fa64cf7c36f78667f8": {
+    "supplier": "Tidewater Cleaning Co",
+    "invoiceNumber": "INV-1003",
+    "invoiceDate": "2026-04-11",
+    "currency": "USD",
+    "items": [
+      {
+        "description": "Label rolls",
+        "quantity": 15,
+        "unitPrice": 8.43,
+        "amount": 126.45
+      },
+      {
+        "description": "Floor cleaner 5L",
+        "quantity": 3,
+        "unitPrice": 77.84,
+        "amount": 233.52
+      },
+      {
+        "description": "Ground coffee 1kg",
+        "quantity": 10,
+        "unitPrice": 41.32,
+        "amount": 413.2
+      },
+      {
+        "description": "Receipt rolls",
+        "quantity": 1,
+        "unitPrice": 3.53,
+        "amount": 3.53
+      },
+      {
+        "description": "Label rolls",
+        "quantity": 19,
+        "unitPrice": 71.05,
+        "amount": 1349.95
+      }
+    ],
+    "tax": null,
+    "total": 2126.65
+  },
+  "20b6eb36167546a5f6f0a83d9eb324dadad064dd6ada390d7014dcadeb3eede4": {
+    "supplier": "Palm Grove Packaging",
+    "invoiceNumber": "INV-1004",
+    "invoiceDate": "2026-01-28",
+    "currency": "LKR",
+    "items": [
+      {
+        "description": "Paper bags",
+        "quantity": 13,
+        "unitPrice": 33.69,
+        "amount": 437.97
+      },
+      {
+        "description": "Floor cleaner 5L",
+        "quantity": 11,
+        "unitPrice": 15.45,
+        "amount": 169.95
+      }
+    ],
+    "tax": 60.79,
+    "total": 668.71
+  },
+  "97073e2dd6e2ff37198337987ea82096489785e8b824c23ed038d0d15637eb5d": {
+    "supplier": "Northlight Stationery",
+    "invoiceNumber": "INV-1005",
+    "invoiceDate": "2026-11-06",
+    "currency": "GBP",
+    "items": [
+      {
+        "description": "Door hinge",
+        "quantity": 20,
+        "unitPrice": 39.88,
+        "amount": 797.6
+      }
+    ],
+    "tax": 79.76,
+    "total": 877.36
+  },
+  "39a1d6d235a4f147ad503ad7d440ae12052168cc99633bc4d95ec1a4eedb5443": {
+    "supplier": "Copper Lane Repairs",
+    "invoiceNumber": "INV-1007",
+    "invoiceDate": "2026-06-28",
+    "currency": "USD",
+    "items": [
+      {
+        "description": "Receipt rolls",
+        "quantity": 11,
+        "unitPrice": 10.66,
+        "amount": 117.26
+      },
+      {
+        "description": "Printer paper A4",
+        "quantity": 7,
+        "unitPrice": 69.5,
+        "amount": 486.5
+      },
+      {
+        "description": "Floor cleaner 5L",
+        "quantity": 14,
+        "unitPrice": 82.49,
+        "amount": 1154.86
+      }
+    ],
+    "tax": 175.86,
+    "total": 1944.48
+  },
+  "f631204e9d99e18161d97103e0ba3d70aee495bd31e5f6e736ce0293c9e50f08": {
+    "supplier": "Northlight Stationery",
+    "invoiceNumber": "INV-1009",
+    "invoiceDate": "2026-10-15",
+    "currency": "USD",
+    "items": [
+      {
+        "description": "Floor cleaner 5L",
+        "quantity": 19,
+        "unitPrice": 12.57,
+        "amount": 238.83
+      },
+      {
+        "description": "Ground coffee 1kg",
+        "quantity": 6,
+        "unitPrice": 37.87,
+        "amount": 227.22
+      },
+      {
+        "description": "Receipt rolls",
+        "quantity": 8,
+        "unitPrice": 64.36,
+        "amount": 514.88
+      }
+    ],
+    "tax": 98.09,
+    "total": 1079.02
+  },
+  "4fa6762606afb49dcce210fa4f75adc348ca35e4d83541b65789b3bb5b9d8a46": {
+    "supplier": "Blue Kettle Foods",
+    "invoiceNumber": "INV-1010",
+    "invoiceDate": "2026-04-28",
+    "currency": "USD",
+    "items": [
+      {
+        "description": "Floor cleaner 5L",
+        "quantity": 3,
+        "unitPrice": 73.4,
+        "amount": 220.2
+      },
+      {
+        "description": "Printer paper A4",
+        "quantity": 2,
+        "unitPrice": 54.39,
+        "amount": 108.78
+      },
+      {
+        "description": "Printer paper A4",
+        "quantity": 6,
+        "unitPrice": 35.7,
+        "amount": 214.2
+      }
+    ],
+    "tax": null,
+    "total": 543.18
+  },
+  "ae15be6447265a1103cc75bfdf0723202dc50e69911b0d3a2691584299e5b39e": {
+    "supplier": "Blue Kettle Foods",
+    "invoiceNumber": "INV-1011",
+    "invoiceDate": "2026-05-12",
+    "currency": "LKR",
+    "items": [
+      {
+        "description": "Ground coffee 1kg",
+        "quantity": 11,
+        "unitPrice": 70.94,
+        "amount": 780.34
+      },
+      {
+        "description": "Printer paper A4",
+        "quantity": 8,
+        "unitPrice": 21.18,
+        "amount": 169.44
+      },
+      {
+        "description": "Door hinge",
+        "quantity": 4,
+        "unitPrice": 86.15,
+        "amount": 344.6
+      },
+      {
+        "description": "Floor cleaner 5L",
+        "quantity": 12,
+        "unitPrice": 47.31,
+        "amount": 567.72
+      }
+    ],
+    "tax": 186.21,
+    "total": 2048.31
+  },
+  "f988a20f0d8486dd816543d203a6cc47b07b0881148f6197d14d0240e7421a18": {
+    "supplier": "Copper Lane Repairs",
+    "invoiceNumber": "INV-1013",
+    "invoiceDate": "2026-02-11",
+    "currency": "USD",
+    "items": [
+      {
+        "description": "Ground coffee 1kg",
+        "quantity": 5,
+        "unitPrice": 46.63,
+        "amount": 233.15
+      },
+      {
+        "description": "Receipt rolls",
+        "quantity": 18,
+        "unitPrice": 73.4,
+        "amount": 1321.2
+      },
+      {
+        "description": "Door hinge",
+        "quantity": 7,
+        "unitPrice": 57.12,
+        "amount": 399.84
+      },
+      {
+        "description": "Door hinge",
+        "quantity": 18,
+        "unitPrice": 12.37,
+        "amount": 222.66
+      }
+    ],
+    "tax": null,
+    "total": 2176.85
+  },
+  "6af0dab6c1813b1096081052511781e7f4addaedc05e528d20f5aba1c227dc18": {
+    "supplier": "Northlight Stationery",
+    "invoiceNumber": "INV-1014",
+    "invoiceDate": "2026-05-18",
+    "currency": "GBP",
+    "items": [
+      {
+        "description": "Ground coffee 1kg",
+        "quantity": 4,
+        "unitPrice": 46.22,
+        "amount": 184.88
+      },
+      {
+        "description": "Ground coffee 1kg",
+        "quantity": 16,
+        "unitPrice": 23.64,
+        "amount": 378.24
+      },
+      {
+        "description": "Floor cleaner 5L",
+        "quantity": 7,
+        "unitPrice": 67.47,
+        "amount": 472.29
+      }
+    ],
+    "tax": null,
+    "total": 1045.41
+  },
+  "5c4677090078b209b38fd5be6b10d0040393b7c098cf05b05ce090a6c3bfdda8": {
+    "supplier": "Northlight Stationery",
+    "invoiceNumber": "INV-1015",
+    "invoiceDate": "2026-08-15",
+    "currency": "USD",
+    "items": [
+      {
+        "description": "Hand soap",
+        "quantity": 10,
+        "unitPrice": 9.06,
+        "amount": 90.6
+      },
+      {
+        "description": "Label rolls",
+        "quantity": 4,
+        "unitPrice": 52.11,
+        "amount": 208.44
+      },
+      {
+        "description": "Ground coffee 1kg",
+        "quantity": 7,
+        "unitPrice": 35.94,
+        "amount": 251.58
+      }
+    ],
+    "tax": null,
+    "total": 550.62
+  },
+  "595f542bcb490ef8365e0134c03c940cfb02e11c5b91b9f86530c1fd930167fd": {
+    "supplier": "Blue Kettle Foods",
+    "invoiceNumber": "INV-1016",
+    "invoiceDate": "2026-05-24",
+    "currency": "GBP",
+    "items": [
+      {
+        "description": "Hand soap",
+        "quantity": 14,
+        "unitPrice": 14.95,
+        "amount": 209.3
+      },
+      {
+        "description": "Floor cleaner 5L",
+        "quantity": 5,
+        "unitPrice": 5.87,
+        "amount": 29.35
+      },
+      {
+        "description": "Label rolls",
+        "quantity": 15,
+        "unitPrice": 86.8,
+        "amount": 1302
+      },
+      {
+        "description": "Floor cleaner 5L",
+        "quantity": 1,
+        "unitPrice": 58.68,
+        "amount": 58.68
+      }
+    ],
+    "tax": 159.93,
+    "total": 1759.26
+  },
+  "5e25c69e2cef3e003ed63f1be5bdcbe5090ab99676c7083ad80028d7edba3063": {
+    "supplier": "Palm Grove Packaging",
+    "invoiceNumber": "INV-1017",
+    "invoiceDate": "2026-06-16",
+    "currency": "LKR",
+    "items": [
+      {
+        "description": "Door hinge",
+        "quantity": 12,
+        "unitPrice": 6.13,
+        "amount": 73.56
+      },
+      {
+        "description": "Paper bags",
+        "quantity": 6,
+        "unitPrice": 55.99,
+        "amount": 335.94
+      },
+      {
+        "description": "Receipt rolls",
+        "quantity": 10,
+        "unitPrice": 57.82,
+        "amount": 578.2
+      },
+      {
+        "description": "Receipt rolls",
+        "quantity": 7,
+        "unitPrice": 79.72,
+        "amount": 558.04
+      },
+      {
+        "description": "Receipt rolls",
+        "quantity": 10,
+        "unitPrice": 44.02,
+        "amount": 440.2
+      }
+    ],
+    "tax": 198.59,
+    "total": 2184.53
+  },
+  "77f8d188ce7d5ff8d4a491667a0be854a891e3ed7254418fda4ed70172d7535a": {
+    "supplier": "Copper Lane Repairs",
+    "invoiceNumber": "INV-1018",
+    "invoiceDate": "2026-11-12",
+    "currency": "USD",
+    "items": [
+      {
+        "description": "Label rolls",
+        "quantity": 14,
+        "unitPrice": 53.15,
+        "amount": 744.1
+      },
+      {
+        "description": "Hand soap",
+        "quantity": 3,
+        "unitPrice": 70.06,
+        "amount": 210.18
+      },
+      {
+        "description": "Paper bags",
+        "quantity": 20,
+        "unitPrice": 39.82,
+        "amount": 796.4
+      }
+    ],
+    "tax": 175.07,
+    "total": 1925.75
+  },
+  "5616b5abbe74a16b61abddfc5667433f99375d60d27826a54f8d07ed67119407": {
+    "supplier": "Tidewater Cleaning Co",
+    "invoiceNumber": "INV-1019",
+    "invoiceDate": "2026-03-13",
+    "currency": "GBP",
+    "items": [
+      {
+        "description": "Printer paper A4",
+        "quantity": 16,
+        "unitPrice": 34.58,
+        "amount": 553.28
+      },
+      {
+        "description": "Door hinge",
+        "quantity": 2,
+        "unitPrice": 83.76,
+        "amount": 167.52
+      },
+      {
+        "description": "Hand soap",
+        "quantity": 19,
+        "unitPrice": 67.29,
+        "amount": 1278.51
+      },
+      {
+        "description": "Paper bags",
+        "quantity": 3,
+        "unitPrice": 43.56,
+        "amount": 130.68
+      },
+      {
+        "description": "Floor cleaner 5L",
+        "quantity": 6,
+        "unitPrice": 23.65,
+        "amount": 141.9
+      }
+    ],
+    "tax": null,
+    "total": 2271.89
+  },
+  "2bb3b4e925b8dab482a46f2ad1b56ba56bfb4c381b16b8fffe269b52353e8bdd": {
+    "supplier": "Tidewater Cleaning Co",
+    "invoiceNumber": "INV-1003",
+    "invoiceDate": "2026-04-11",
+    "currency": "USD",
+    "items": [
+      {
+        "description": "Label rolls",
+        "quantity": 15,
+        "unitPrice": 8.43,
+        "amount": 126.45
+      },
+      {
+        "description": "Floor cleaner 5L",
+        "quantity": 3,
+        "unitPrice": 77.84,
+        "amount": 233.52
+      },
+      {
+        "description": "Ground coffee 1kg",
+        "quantity": 10,
+        "unitPrice": 41.32,
+        "amount": 413.2
+      },
+      {
+        "description": "Receipt rolls",
+        "quantity": 1,
+        "unitPrice": 3.53,
+        "amount": 3.53
+      },
+      {
+        "description": "Label rolls",
+        "quantity": 19,
+        "unitPrice": 71.05,
+        "amount": 1349.95
+      }
+    ],
+    "tax": null,
+    "total": 2126.65
+  }
+}
