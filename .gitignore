@@ -7,5 +7,8 @@ dist
 # Secrets: database password, JWT secret, Gemini key. Never commit this.
 .env
 
+# Local API test requests
+requests.http
+
 # Files macOS creates in folders
 .DS_Store
