@@ -176,7 +176,7 @@ export function invoicesRouter(extract: Extract) {
     res.json(await withIssues((await Invoice.findById(id)) as InvoiceDoc));
   });
 
-  router.put("/:id/approve", async (req, res) => {
+  router.post("/:id/approve", async (req, res) => {
     const { id } = idParams.parse(req.params);
     const invoice = await Invoice.findOne({ _id: id, owner: req.user._id });
     if (!invoice) return res.status(404).json({ error: "Invoice not found" });
