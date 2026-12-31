@@ -19,7 +19,7 @@ export default function App() {
     setUser(null);
   }
 
-  if (loading) return <p className="quiet">Loading...</p>;
+  if (loading) return <p className="quiet loading">Loading...</p>;
   if (!user) return <AuthPage onLogin={setUser} />;
   return <Inbox user={user} onLogout={logout} />;
 }

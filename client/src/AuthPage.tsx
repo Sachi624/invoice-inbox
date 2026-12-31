@@ -27,44 +27,69 @@ export default function AuthPage({
 
   return (
     <main className="auth">
-      <h1>Invoice Inbox</h1>
-      <form onSubmit={submit}>
-        {isNew && (
-          <label>
-            Your name
-            <input name="name" autoComplete="name" required />
+      <div className="auth-card">
+        <h1>{isNew ? "Create your account" : "Log in"}</h1>
+        <form onSubmit={submit}>
+          {isNew && (
+            <label className="field">
+              Your name
+              <input
+                className="input"
+                name="name"
+                autoComplete="name"
+                placeholder="Full name"
+                maxLength={80}
+                required
+              />
+            </label>
+          )}
+          <label className="field">
+            Email
+            <input
+              className="input"
+              name="email"
+              type="email"
+              autoComplete="email"
+              placeholder="name@example.com"
+              required
+            />
           </label>
-        )}
-        <label>
-          Email
-          <input name="email" type="email" autoComplete="email" required />
-        </label>
-        <label>
-          Password
-          <input
-            name="password"
-            type="password"
-            minLength={8}
-            autoComplete={isNew ? "new-password" : "current-password"}
-          />
-        </label>
-        {error && (
-          <p className="error" role="alert">
-            {error}
-          </p>
-        )}
-        <button className="primary" disabled={busy}>
-          {isNew ? "Create account" : "Log in"}
-        </button>
-      </form>
-      <button
-        onClick={() => {
-          setIsNew(!isNew);
-          setError("");
-        }}
-      >
-        {isNew ? "I already have an account" : "Create a new account"}
-      </button>
+          <label className="field">
+            Password
+            <input
+              className="input"
+              name="password"
+              type="password"
+              minLength={8}
+              placeholder={isNew ? "Choose a password" : "Your password"}
+              autoComplete={isNew ? "new-password" : "current-password"}
+              required
+            />
+            {isNew && <small>At least 8 characters</small>}
+          </label>
+          {error && (
+            <p className="error" role="alert">
+              {error}
+            </p>
+          )}
+          <button className="button primary" disabled={busy}>
+            {isNew ? "Create account" : "Log in"}
+          </button>
+        </form>
+        <p className="auth-switch">
+          {isNew ? "Already have an account?" : "New here?"}{" "}
+          <button
+            type="button"
+            className="text-button"
+            onClick={() => {
+              setIsNew(!isNew);
+              setError("");
+            }}
+          >
+            {isNew ? "Log in" : "Create an account"}
+          </button>
+        </p>
+      </div>
     </main>
   );
 }
